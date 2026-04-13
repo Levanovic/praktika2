@@ -96,7 +96,7 @@ void Pasalinti_mokini() {
         }else {
             for (int i = pasirinkimas; i < mokiniukiekis - 1; i++) {
                 vardai[i] = vardai[i + 1];
-                for (int j = i + 1; j < 10; j++) {
+                for (int j = 0; j < 10; j++) {
                     stud_pazymiai[i][j] = stud_pazymiai[i + 1][j];
                 }
             }
