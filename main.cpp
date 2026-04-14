@@ -126,6 +126,9 @@ while (true) {
             Pasalinti_mokini();
         }else if (veiksmas == 5) {
             break;
+        }else {
+            cout << "!!!Blogas pasirenkimas!!!" << endl;
+            cout << endl;
         }
     }
 
